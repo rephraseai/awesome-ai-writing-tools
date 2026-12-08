@@ -16,6 +16,7 @@ This is a curated list of tools for rewriting text, checking grammar, adjusting 
 
 ## Rewriters and Paraphrasers
 
+- [HumanPen](https://humanpen.net) - Rewrites whole DOCX and PPTX documents in place, in the document's original language across 35 languages including Arabic, and returns the same editable format.
 - [Rephrase AI](https://www.rephraseai.com) - Rewrites text in a chosen tone, with Academic, Professional, Casual and Creative profiles, and keeps the meaning the same.
 - [Scribbr Paraphrasing Tool](https://www.scribbr.com/paraphrasing-tool/) - A free paraphrasing tool for students and writers, powered by QuillBot, that rephrases sentences and paragraphs.
 - [Spinbot](https://spinbot.com) - A free text rewriting tool that rewords articles and paragraphs into new phrasing.
