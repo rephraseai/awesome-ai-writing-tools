@@ -79,6 +79,7 @@ This is a curated list of tools for rewriting text, checking grammar, adjusting 
 - [alex](https://alexjs.com) - A command line linter that flags insensitive or inconsiderate phrasing and suggests alternatives.
 - [LTeX+](https://ltex-plus.github.io/ltex-plus/) - An offline grammar and spelling checker that uses LanguageTool in editors, with support for LaTeX, Markdown, and other markup formats.
 - [proselint](https://codeberg.org/amperser/proselint) - A linter for prose that checks style, typography, and wording issues.
+- [Quarry](https://thestoryshack.com/writer/ai-assisted-writing/) - Connect an MCP client to search manuscripts and check character details against linked story notes.
 - [Rephrase AI MCP Server](https://github.com/rephraseai/rephraseai-mcp) - A hosted MCP server for rewriting text in a chosen tone. It needs a Rephrase AI account.
 - [Sapling MCP Server](https://sapling.ai/mcp) - A hosted MCP server that gives assistants access to Sapling tools for grammar checks, paraphrasing, and AI detection.
 - [textlint](https://textlint.org) - An open source text linter for natural language, with plugins for Markdown and other formats.
